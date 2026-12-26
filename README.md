@@ -98,20 +98,12 @@ A cinematic, scroll-driven portfolio site with a custom camera rig, a solar-syst
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dishantgahlot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishantgahlot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dishantgahlot&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dishantgahlot&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=00C6FF" width="95%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=dishantgahlot&theme=tokyonight&no-frame=true&column=4&margin-w=10&margin-h=10" />
+<a href="https://gitscore.live/dishantgahlot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/dishantgahlot?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/dishantgahlot?style=card" alt="GitScore for dishantgahlot" />
+  </picture>
+</a>
 
 </div>
 
